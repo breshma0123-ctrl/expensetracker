@@ -1,38 +1,145 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #c9b2dd;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.page {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  padding: 30px;
+}
+
+.container {
+  width: 370px;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  font-size: 25px;
+  margin-bottom: 40px;
+}
+
+.balance p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.balance h2 {
+  margin: 3px 0 25px;
+  font-size: 30px;
+  font-weight: normal;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 15px 10px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.summary h3 {
+  font-size: 13px;
+  text-align: center;
+  margin: 0;
+}
+
+.summary p {
+  font-size: 23px;
+  margin: 5px 0 0;
+}
+
+.income {
+  color: #55c968;
+}
+
+.expense {
+  color: #f25b61;
+}
+
+.line {
+  height: 45px;
+  width: 1px;
+  background: #ddd;
+}
+
+.section-title {
+  font-size: 18px;
+  margin-top: 45px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #dfc8ed;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.income-border {
+  border-right: 5px solid #55c968;
+}
+
+.expense-border {
+  border-right: 5px solid #f25b61;
+}
+
+.form {
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.form label {
+  display: block;
+  margin-bottom: 8px;
+  margin-top: 10px;
+}
+
+.form input[type="text"],
+.form input[type="number"] {
+  width: 100%;
+  padding: 7px;
+  border: 1px solid #d9c4e8;
+  border-radius: 6px;
+  outline: none;
+}
+
+.radio {
+  margin: 15px 0;
+}
+
+.radio label {
+  margin: 12px 0;
+}
+
+.radio input {
+  margin-right: 12px;
+}
+
+.form button {
+  width: 100%;
+  padding: 7px;
+  border: none;
+  border-radius: 6px;
+  background: #9160c5;
   color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  font-size: 16px;
+  cursor: pointer;
 }
